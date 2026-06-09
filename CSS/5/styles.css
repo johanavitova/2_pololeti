@@ -1,0 +1,14 @@
+.content-box, .border-box {
+  width: 200px;
+  height: 50px;
+  background: tan;
+  margin: 8px 0;
+  padding: 20px;
+  border: 10px solid burlywood;
+  display: grid; place-items: center;
+}
+
+
+/* rozdíl v režimu výpočtu */
+.content-box { box-sizing: content-box; }  /* výchozí chování */
+.border-box  { box-sizing: border-box;  }  /* stabilní velikost */

@@ -1,0 +1,22 @@
+body { 
+  margin: 2pt; 
+  padding: 2pt; 
+  font-family: Helvetica, Arial, sans-serif; 
+}
+.demo-wrap { 
+  padding: 16px; 
+}
+
+/* DEMO BOX – content má 300 × 50 px */
+.demo {
+  border: 10px solid tan;
+  width: 300px;           /* content width */
+  height: 50px;           /* content height */
+  background-color: burlywood;
+  margin: 20px;           /* vnější mezera – nepočítá se do velikosti boxu */
+  padding-top: 100px;
+  padding-right: 90px;
+  padding-bottom: 30px;
+  padding-left: 140px;
+  display: grid; place-items: center;
+}
